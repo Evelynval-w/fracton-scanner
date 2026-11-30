@@ -1,11 +1,11 @@
-Shortlist is now 17480 streamers: 2109 new since the last scan, 17 showing new giveaway or sponsor activity.
+Shortlist is now 15463 streamers: 2099 new since the last scan, 15 showing new giveaway or sponsor activity.
 
 **Worth a look:**
 
-- **[Soviliss](https://twitch.tv/soviliss)** - 79/100, CA, 400 followers, 42.5 avg viewers, 10.62% engagement - runs giveaways
-- **[Toutuntotem](https://twitch.tv/toutuntotem)** - 73/100, CA, 131 followers, 9 avg viewers, 6.87% engagement - runs giveaways
-- **[TheCrustyAlmond](https://twitch.tv/thecrustyalmond)** - 71/100, UK?, 125 followers, 13.2 avg viewers, 10.56% engagement - runs giveaways
-- **[BOOkcpu](https://twitch.tv/bookcpu)** - 67/100, UK?, 112 followers, 22.5 avg viewers, 20.09% engagement
-- **[gunzablazin80](https://twitch.tv/gunzablazin80)** - 66/100, CA, 143 followers, 21 avg viewers, 14.69% engagement
+- **[peethanlol](https://twitch.tv/peethanlol)** - 67/100, UK?, 188 followers, 20.7 avg viewers, 11.01% engagement
+- **[TommyyGunns](https://twitch.tv/tommyygunns)** - 65/100, US/CA?, 121 followers, 15.5 avg viewers, 12.81% engagement - runs giveaways
+- **[TheJungleWalrus](https://twitch.tv/thejunglewalrus)** - 64/100, UK?, 683 followers, 57.8 avg viewers, 8.46% engagement
+- **[hinxeDzin](https://twitch.tv/hinxedzin)** - 62/100, UK?, 220 followers, 29.6 avg viewers, 13.45% engagement
+- **[guckylive](https://twitch.tv/guckylive)** - 61/100, US/CA?, 480 followers, 22.3 avg viewers, 4.65% engagement
 
 Full notes in `data/LATEST.md`; full data in the Excel pack and the board.
