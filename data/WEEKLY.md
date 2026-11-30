@@ -1,65 +1,65 @@
-# Weekly scan summary - week to 02 Nov 2026
+# Weekly scan summary - week to 30 Nov 2026
 
-- **8319 streamers on the shortlist** right now
-- **8487 new** this week
-- **410** currently showing giveaway or sponsor activity
-- 5 scans completed over the week
-- 165035 combined live viewers across the shortlist
+- **15463 streamers on the shortlist** right now
+- **2561 new** this week
+- **689** currently showing giveaway or sponsor activity
+- 2 scans completed over the week
+- 282585 combined live viewers across the shortlist
 
-**Where they are:** UK? 6599, US 619, UK 585, CA 358, US/CA? 158
+**Where they are:** UK? 8689, US/CA? 3543, US 1479, CA 897, UK 855
 
 ## Best new finds this week
 
 | Score | Streamer | Where | Followers | Avg viewers | Engagement |
 |---|---|---|---|---|---|
-| 79 | [ezri1_0](https://twitch.tv/ezri1_0) | UK? | 630 | 63.5 | 10.08% |
-| 77 | [JasonAndFrankie](https://twitch.tv/jasonandfrankie) | UK | 119 | 13.5 | 11.34% |
-| 77 | [UnbeatableMusic](https://twitch.tv/unbeatablemusic) | UK | 290 | 33.3 | 11.48% |
-| 73 | [FujiwaraTofuShop_](https://twitch.tv/fujiwaratofushop_) | UK? | 164 | 49.7 | 30.3% |
-| 73 | [Cod_Wonderful](https://twitch.tv/cod_wonderful) | UK? | 893 | 70.8 | 7.93% |
-| 73 | [sillysausagedonut](https://twitch.tv/sillysausagedonut) | UK? | 332 | 34.5 | 10.39% |
-| 73 | [Im_SneakyDBeaky](https://twitch.tv/im_sneakydbeaky) | UK? | 106 | 21.5 | 20.28% |
-| 71 | [heynoxie](https://twitch.tv/heynoxie) | UK? | 119 | 14.0 | 11.76% |
-| 70 | [lashine2](https://twitch.tv/lashine2) | US | 181 | 16.8 | 9.28% |
-| 68 | [Juli_MillerTV](https://twitch.tv/juli_millertv) | CA | 621 | 57.3 | 9.23% |
-| 68 | [Magic_Rage2011](https://twitch.tv/magic_rage2011) | US/CA? | 100 | 12.5 | 12.5% |
-| 68 | [mikaeel1011](https://twitch.tv/mikaeel1011) | CA | 179 | 12.5 | 6.98% |
-| 68 | [Piquant_Shrew](https://twitch.tv/piquant_shrew) | US/CA? | 103 | 11.7 | 11.36% |
-| 68 | [FundayDriver](https://twitch.tv/fundaydriver) | CA | 259 | 24.0 | 9.27% |
-| 68 | [Midnight_Aura_](https://twitch.tv/midnight_aura_) | UK? | 137 | 14.3 | 10.44% |
+| 77 | [Soviliss](https://twitch.tv/soviliss) | CA | 461 | 42.5 | 9.22% |
+| 71 | [TheCrustyAlmond](https://twitch.tv/thecrustyalmond) | UK? | 137 | 13.2 | 9.64% |
+| 70 | [Toutuntotem](https://twitch.tv/toutuntotem) | CA | 146 | 9.2 | 6.3% |
+| 67 | [BOOkcpu](https://twitch.tv/bookcpu) | UK? | 122 | 21.6 | 17.7% |
+| 67 | [gunzablazin80](https://twitch.tv/gunzablazin80) | CA | 158 | 21.0 | 13.29% |
+| 65 | [TommyyGunns](https://twitch.tv/tommyygunns) | US/CA? | 121 | 15.5 | 12.81% |
+| 64 | [ItsStradsOrBrad](https://twitch.tv/itsstradsorbrad) | UK | 104 | 26.0 | 25.0% |
+| 64 | [WhoopieGhoulberg](https://twitch.tv/whoopieghoulberg) | UK | 116 | 16.0 | 13.79% |
+| 62 | [CoznicTV](https://twitch.tv/coznictv) | US/CA? | 645 | 36.0 | 5.58% |
+| 62 | [midnightrose17_](https://twitch.tv/midnightrose17_) | CA | 117 | 12.0 | 10.26% |
+| 61 | [guckylive](https://twitch.tv/guckylive) | US/CA? | 480 | 22.3 | 4.65% |
+| 61 | [RivtalDM](https://twitch.tv/rivtaldm) | US | 363 | 32.0 | 8.82% |
+| 60 | [Aiden_mooo](https://twitch.tv/aiden_mooo) | UK? | 128 | 9.7 | 7.58% |
+| 60 | [eric14_emp](https://twitch.tv/eric14_emp) | UK? | 156 | 33.2 | 21.28% |
+| 60 | [Ladz11](https://twitch.tv/ladz11) | UK? | 112 | 34.2 | 30.54% |
 
 ## Giveaway and sponsor activity
-- **8svaldoo** (UK?, 947 followers) - runs giveaways
-- **AbsChats** (UK, 2,107 followers) - runs giveaways
-- **Abstics** (UK?, 3,202 followers) - code ABSTICS
-- **AbyssalBearVT** (UK?, 482 followers) - runs giveaways
-- **AdrianHalliwellVT** (UK?, 187 followers) - code VERONICA
-- **adrienne_mariee** (UK?, 3,252 followers) - runs giveaways
-- **AeSir_ReBorn** (US/CA?, 597 followers) - runs giveaways
-- **Aether_Kitty** (UK?, 2,292 followers) - runs giveaways
-- **aethybryr** (US, 940 followers) - runs giveaways
-- **AgentJokerVT** (UK?, 462 followers) - runs giveaways
-- **alleycatpack** (UK, 808 followers) - runs giveaways
-- **amethystmaps** (UK?, 6,704 followers) - code AMETHYST
-- **AngelicLin** (UK?, 7,543 followers) - runs giveaways
-- **ApocalypticSith** (UK?, 2,075 followers) - code DEMON, HALLOWEEN
-- **Arcomere** (CA, 560 followers) - runs giveaways
-- **asaphol** (UK, 3,164 followers) - runs giveaways
-- **AscalonArts** (UK?, 1,170 followers) - runs giveaways
-- **AudaSarty** (UK, 1,301 followers) - code AUDASARTY
-- **auggiegames2251** (UK?, 2,529 followers) - code AUGGIEGAMES2251
-- **AyoooJimbo** (UK?, 750 followers) - code AYOJIMBO
+- **0000rico** (CA, 852 followers) - runs giveaways
+- **31_Ash** (UK, 1,275 followers) - code 31ASH
+- **5ithzOg** (UK?, 138 followers) - runs giveaways
+- **619Len** (US, 1,537 followers) - code 619LEN
+- **7Aatreyu7** (US/CA?, 432 followers) - runs giveaways
+- **80HDSubstance** (UK?, 3,935 followers) - code NINJABERRY
+- **99PCTGOD** (UK?, 3,728 followers) - runs giveaways
+- **Abstics** (UK?, 3,231 followers) - code ABSTICS
+- **AbyssalBearVT** (UK?, 531 followers) - runs giveaways
+- **ActualEducation** (US/CA?, 2,672 followers) - runs giveaways
+- **Aether_Kitty** (UK?, 2,305 followers) - runs giveaways
+- **aethybryr** (US, 970 followers) - runs giveaways
+- **AgentJokerVT** (UK?, 554 followers) - runs giveaways
+- **agentsadboi** (US/CA?, 1,594 followers) - code AGENTSADBOI
+- **Ai_Andrew_** (UK?, 1,329 followers) - code WERDNA
+- **AikoWraith** (UK?, 632 followers) - runs giveaways, code AIKOWRAITH
+- **Aileeniebeans** (UK?, 362 followers) - runs giveaways
+- **Airhead022** (US/CA?, 3,416 followers) - code AIRHEAD022, ENGLISH
+- **ajshowem** (UK, 5,431 followers) - code AJSHOWEM
+- **AlienZ_Z** (UK?, 1,591 followers) - runs giveaways
 
 ## Climbing the list
-- VVouldyoukindly: 41 -> 80
-- Cod_Wonderful: 41 -> 73
-- twitchyPEANUTT: 26 -> 58
-- Coco_Tax: 36 -> 63
-- ezeewow: 34 -> 58
-- kirstensavory: 40 -> 64
-- Nalahoops: 30 -> 54
-- RipandShipbyMoonshot: 34 -> 58
-- Lilo3t: 37 -> 60
-- MondayNightHugz: 48 -> 71
+- HaasChaos: 22 -> 41
+- praisewz_: 21 -> 40
+- BrainiacVP: 26 -> 44
+- karqueuetie: 24 -> 42
+- StompsBurr: 37 -> 55
+- Eotidiss: 34 -> 51
+- moorebidTV: 41 -> 58
+- Alyciiea: 22 -> 38
+- giraffey_: 43 -> 59
+- lilly_gothic: 37 -> 53
 
 Full detail in `data/fracton_streamers.xlsx` and `data/fracton_board.html`.
