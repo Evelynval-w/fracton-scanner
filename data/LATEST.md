@@ -1,70 +1,58 @@
-# Scan 30 Nov 2026 02:28 UTC
+# Scan 01 Dec 2026 09:09 UTC
 
-**15463 on the shortlist** out of 48246 channels tracked, over 9 day(s) of scanning. 2529 with confirmed location, 505 running giveaways, 282585 combined live viewers.
+**14128 on the shortlist** out of 47948 channels tracked, over 9 day(s) of scanning. 2262 with confirmed location, 446 running giveaways, 258420 combined live viewers.
 
-## New on the shortlist (2099)
+## New on the shortlist (580)
 
 | Score | Streamer | Where | Followers | Avg viewers | Engagement | Signals |
 |---|---|---|---|---|---|---|
-| 67 | [peethanlol](https://twitch.tv/peethanlol) | UK? | 188 | 20.7 | 11.01% | - |
-| 65 | [TommyyGunns](https://twitch.tv/tommyygunns) | US/CA? | 121 | 15.5 | 12.81% | giveaways |
-| 64 | [TheJungleWalrus](https://twitch.tv/thejunglewalrus) | UK? | 683 | 57.8 | 8.46% | - |
-| 62 | [hinxeDzin](https://twitch.tv/hinxedzin) | UK? | 220 | 29.6 | 13.45% | - |
-| 61 | [guckylive](https://twitch.tv/guckylive) | US/CA? | 480 | 22.3 | 4.65% | - |
-| 61 | [RivtalDM](https://twitch.tv/rivtaldm) | US | 363 | 32 | 8.82% | - |
-| 59 | [scorpii____](https://twitch.tv/scorpii____) | UK | 885 | 109 | 12.32% | - |
-| 59 | [lillyemsw](https://twitch.tv/lillyemsw) | UK | 121 | 16.5 | 13.64% | - |
-| 58 | [Squiderella](https://twitch.tv/squiderella) | UK | 4,975 | 60.5 | 1.22% | giveaways, code SQUIDERELLA |
-| 56 | [myst1cbear](https://twitch.tv/myst1cbear) | UK | 278 | 20 | 7.19% | - |
-| 56 | [Zoralyra](https://twitch.tv/zoralyra) | CA | 612 | 23.5 | 3.84% | - |
-| 56 | [lmaonattt](https://twitch.tv/lmaonattt) | US/CA? | 982 | 67 | 6.82% | code LMAONAT |
-| 56 | [dubbzy7](https://twitch.tv/dubbzy7) | US/CA? | 100 | 7 | 7.0% | giveaways |
-| 55 | [OtsuKoko](https://twitch.tv/otsukoko) | UK? | 267 | 59 | 22.1% | - |
-| 55 | [Cafrienzy](https://twitch.tv/cafrienzy) | UK? | 100 | 8.7 | 8.7% | - |
-| 55 | [wordsandmuzik](https://twitch.tv/wordsandmuzik) | US/CA? | 100 | 12.2 | 12.2% | - |
-| 55 | [LyriLee](https://twitch.tv/lyrilee) | US | 606 | 41 | 6.77% | - |
-| 55 | [mbeheadshot_103](https://twitch.tv/mbeheadshot_103) | US/CA? | 372 | 106.8 | 28.71% | - |
-| 55 | [akirekloty236](https://twitch.tv/akirekloty236) | US/CA? | 133 | 48.5 | 36.47% | - |
-| 55 | [ASMarvellous](https://twitch.tv/asmarvellous) | UK? | 256 | 25 | 9.77% | - |
-| 55 | [justahlilpp69](https://twitch.tv/justahlilpp69) | US/CA? | 125 | 21 | 16.8% | - |
-| 55 | [archangel_zim](https://twitch.tv/archangel_zim) | US/CA? | 342 | 61 | 17.84% | - |
-| 55 | [ChiefSquatch401](https://twitch.tv/chiefsquatch401) | US | 117 | 13 | 11.11% | - |
-| 55 | [pyjamashorts](https://twitch.tv/pyjamashorts) | US/CA? | 425 | 63 | 14.82% | - |
-| 55 | [SilkSong3](https://twitch.tv/silksong3) | UK? | 162 | 74.5 | 45.99% | - |
+| 60 | [djackymix](https://twitch.tv/djackymix) | UK? | 367 | 64 | 17.44% | - |
+| 56 | [SolarisNightmare](https://twitch.tv/solarisnightmare) | UK? | 103 | 7 | 6.8% | giveaways |
+| 55 | [Towmater4](https://twitch.tv/towmater4) | UK? | 238 | 97 | 40.76% | - |
+| 55 | [Titan8Crayon](https://twitch.tv/titan8crayon) | US/CA? | 4,816 | 40.2 | 0.83% | giveaways |
+| 55 | [nanaparvana](https://twitch.tv/nanaparvana) | UK? | 182 | 18.8 | 10.33% | - |
+| 55 | [Scelus_the_Beetle](https://twitch.tv/scelus_the_beetle) | US/CA? | 145 | 29.5 | 20.34% | - |
+| 55 | [Faboulous39](https://twitch.tv/faboulous39) | US/CA? | 241 | 28 | 11.62% | - |
+| 55 | [doeraememnm2](https://twitch.tv/doeraememnm2) | UK? | 240 | 55.5 | 23.12% | - |
+| 55 | [casserolesdish](https://twitch.tv/casserolesdish) | US/CA? | 160 | 42.5 | 26.56% | - |
+| 55 | [YaBoiVoiDZzz](https://twitch.tv/yaboivoidzzz) | US/CA? | 292 | 32.5 | 11.13% | - |
+| 55 | [Cheyceratops2319](https://twitch.tv/cheyceratops2319) | US/CA? | 194 | 48.5 | 25.0% | - |
+| 55 | [duddybrainzz](https://twitch.tv/duddybrainzz) | US/CA? | 322 | 32.5 | 10.09% | - |
+| 55 | [Berserk_Dota2_League_2](https://twitch.tv/berserk_dota2_league_2) | UK? | 158 | 22 | 13.92% | - |
+| 54 | [Sneaky_31415](https://twitch.tv/sneaky_31415) | UK? | 644 | 50.8 | 7.89% | - |
+| 53 | [Supply_Guy6672](https://twitch.tv/supply_guy6672) | UK? | 520 | 11.6 | 2.23% | giveaways |
+| 50 | [Pyritilian](https://twitch.tv/pyritilian) | US/CA? | 112 | 11 | 9.82% | - |
+| 50 | [JustDevisFine](https://twitch.tv/justdevisfine) | US/CA? | 105 | 11 | 10.48% | - |
+| 50 | [Splotchu](https://twitch.tv/splotchu) | US/CA? | 156 | 18 | 11.54% | - |
+| 50 | [nimoraaa](https://twitch.tv/nimoraaa) | US/CA? | 336 | 104.5 | 31.1% | - |
+| 50 | [drayunplugged](https://twitch.tv/drayunplugged) | US/CA? | 100 | 11.5 | 11.5% | - |
+| 49 | [fairplayism](https://twitch.tv/fairplayism) | US/CA? | 129 | 6 | 4.65% | code COMING, FAIRPLAYISM |
+| 49 | [CommanderSquatch1](https://twitch.tv/commandersquatch1) | US/CA? | 610 | 35.2 | 5.77% | - |
+| 49 | [GrimXee](https://twitch.tv/grimxee) | US/CA? | 289 | 22.5 | 7.79% | - |
+| 49 | [dexterthelab3](https://twitch.tv/dexterthelab3) | US/CA? | 124 | 5.8 | 4.68% | code DEXTERTHELAB3 |
+| 49 | [astraldyad](https://twitch.tv/astraldyad) | US/CA? | 110 | 10.5 | 9.55% | - |
 
-## Newly spotted giveaway or sponsor activity (15)
-- **Zandrais** started advertising a giveaway - I got that Berzerker in me - **Game Copy Giveaway Dec 10**
-- **Metakirinkutochi** started advertising a giveaway - [Giveaways] Some Chillframe with @archangel7774
-- **moorebidTV** started advertising a giveaway - Next Giveaway is December 13th! Rob Run Wipe Today! Day 94 of 365 || Ex-Pro/Previous #1 Apex Pred
-- **RinniBun** started advertising a giveaway - [DROPS]🌙 ༺ ☆  SUNDAY BUNDAY | LUDRA/S2 PREP | NAE NEZ | Adv Giftcard Raffle! ☆ ༺ 🌙 @rinnibun🌙🐇 LAST DAY !uwumerch !giftm
-- **StompsBurr** started advertising a giveaway - [18+] FREE COMMISSION RAFFLE STREAM! 🐻 1 SUB = SONG REQUEST! 🌌 Furry 🐾 | LGBT+ | Discussion 🗣️ | Q&A Friendly 🐻
-- **AnthonyDoesTTV** is carrying code THANKS2026 - Welcome to my video store!  CODE :THANKS2026 for 30% off all merch! RAIDERS: @PunkRockPrincess
-- **pizzaman69** is carrying code PIZZAMAN69 - just chillin | it's all luv ❤️ come vibe
-- **Eotidiss** started advertising a giveaway - [Day 29 Friend-A-Thon] Hungover? Let's fight about it. !friend
-- **TigerRose96** started advertising a giveaway - 🐯🌹18+ | 420 friendly | Fortnite | Token Hunting💜✨
-- **ScubaSheeves** started advertising a giveaway - NA | Legendary Giveaway at 1000 Followers | !wvw !sheevchat💀💀💀
-- **BrainiacVP** started advertising a giveaway - 🔴LIVE | Pirate Token, Tournaments, Then Giveaways | #brainiacvp
-- **karqueuetie** started advertising a giveaway - 18+ | Finishing Chapter 1 Today! 💖 | !giveaway !vampire !kofi
-- **WindowOfTime** is carrying code CUU7ZS - Ranked, All or Nothing and PvP Siege ! - [Free Gift Code For New and Returning Players - S28B033] Beacon Recruitment Cod
-- **iArmaniSalami** is carrying code WITH - AI VIBE CODE WITH CULL [18/60]
-- **praisewz_** started advertising a giveaway - Nobel Prize Winner, Ex Navy Seal, Future WNBA Champion Hawks 2s. | 2026 EWC Finalist.
+## Newly spotted giveaway or sponsor activity (3)
+- **BuschyBear** started advertising a giveaway - back in loser q's...  !GIVEAWAY !GIVEAWAY
+- **ellatonin** started advertising a giveaway - |+18| Dream Essence Redeem Stream & Spontaneous art giveaway!
+- **TaylorTrapped** started advertising a giveaway - 🫪 HELLO 30's --> LEGO BUILDING --> GAMES --> WHEEL SPINS --> YEAAAA BUDDDYY🎉
 
 ## Score moves
-- HaasChaos: 22 -> 41 (up), 49.5 avg viewers, 2 days live
-- praisewz_: 21 -> 40 (up), 10.7 avg viewers, 3 days live
-- StompsBurr: 37 -> 55 (up), 28.8 avg viewers, 4 days live
-- BrainiacVP: 26 -> 44 (up), 7 avg viewers, 3 days live
-- karqueuetie: 24 -> 42 (up), 13 avg viewers, 3 days live
-- moorebidTV: 41 -> 58 (up), 11.8 avg viewers, 8 days live
-- Eotidiss: 34 -> 51 (up), 12.8 avg viewers, 8 days live
-- giraffey_: 43 -> 59 (up), 28.3 avg viewers, 3 days live
-- lilly_gothic: 37 -> 53 (up), 87.3 avg viewers, 3 days live
-- TigerRose96: 32 -> 48 (up), 7 avg viewers, 4 days live
-- ScubaSheeves: 30 -> 46 (up), 14.2 avg viewers, 5 days live
-- Alyciiea: 22 -> 38 (up), 24.5 avg viewers, 2 days live
-- RinniBun: 41 -> 56 (up), 52.1 avg viewers, 8 days live
-- properpatdown: 30 -> 45 (up), 17 avg viewers, 4 days live
-- Metakirinkutochi: 55 -> 69 (up), 13.4 avg viewers, 5 days live
+- BuschyBear: 55 -> 76 (up), 17.6 avg viewers, 5 days live
+- ellatonin: 33 -> 51 (up), 29.2 avg viewers, 4 days live
+- TaylorTrapped: 33 -> 51 (up), 14.3 avg viewers, 3 days live
+- TensionGG: 42 -> 58 (up), 54 avg viewers, 3 days live
+- ArtTigg: 23 -> 35 (up), 22 avg viewers, 3 days live
+- MudOnMyGuccii: 29 -> 40 (up), 34 avg viewers, 2 days live
+- ReinaRoyal: 33 -> 42 (up), 20 avg viewers, 3 days live
+- DISWHOMATTER: 31 -> 40 (up), 22.2 avg viewers, 4 days live
+- mage_old: 28 -> 37 (up), 26 avg viewers, 4 days live
+- tzwang97: 41 -> 49 (up), 24.3 avg viewers, 3 days live
+- Grit_Warrior: 38 -> 46 (up), 101 avg viewers, 4 days live
+- swampjugz: 33 -> 41 (up), 23 avg viewers, 4 days live
+- lazyboyzworld: 23 -> 31 (up), 20.7 avg viewers, 3 days live
+- ItzDeionTV: 22 -> 30 (up), 26.3 avg viewers, 3 days live
+- lilly_gothic: 53 -> 60 (up), 74.2 avg viewers, 4 days live
 
-## Dropped off (4116)
-006798colas, 00yooh, 030Snake, 0_0Myles, 0leal, 0middle, 0r1yami, 100up, 13lade, 1AndOnlyBabaloots, 1Lati, 1NS4H3, 1sleepyolive, 1Speeeedy_1, 30GP, 33kry, 379trix, 3nok, 3Shai, 40GForever, 40k_Farva, 4everSlayz, 4fashion, 4HitComboStreams, 4noth3r_chan, 508ry, 5ricc, 5upreeme, 615goonie, 6ixmade, 6Lxzyy, 6SUX6, 6xL_fr, 7atex, 7CrystalMing4, 7onSnow, 7zsullymc, 8shirs, A1Bets, A1rBorneTV
+## Dropped off (1915)
+0GChimp, 0hthatskatt, 1BlackDorian, 23KCO, 31_Ash, 32Degrees, 3pkkilla, 3regrets, 4daWRLD, 8bitbunnie_, 8EARL8, 8Spooky, 90sCamanthaSkye, 99PCTGOD, a_blue_dalek, a_Taraxia, AAACooldown, AaronBurr_Sir, AaronScotz, Abaresss, abdcreates, AbeInTheKitchen, absterr_, Abstics, AbstractOmniverse, Ace_Beaton, Acegamersam, AceofSpadesTH, acialol, acidglitt3r, AcolyteSynpai, Adalime_Greyhound, AdamTheBloody, AdmiralKobayashi, AeonPup, Aerial_Labs, AesirTalley, AgarRushingTTV, Aheeyuh, Ahnschlott
