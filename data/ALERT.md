@@ -1,11 +1,11 @@
-Shortlist is now 14128 streamers: 580 new since the last scan, 3 showing new giveaway or sponsor activity.
+Shortlist is now 12921 streamers: 399 new since the last scan, 0 showing new giveaway or sponsor activity.
 
 **Worth a look:**
 
-- **[djackymix](https://twitch.tv/djackymix)** - 60/100, UK?, 367 followers, 64 avg viewers, 17.44% engagement
-- **[SolarisNightmare](https://twitch.tv/solarisnightmare)** - 56/100, UK?, 103 followers, 7 avg viewers, 6.8% engagement - runs giveaways
-- **[Towmater4](https://twitch.tv/towmater4)** - 55/100, UK?, 238 followers, 97 avg viewers, 40.76% engagement
-- **[Titan8Crayon](https://twitch.tv/titan8crayon)** - 55/100, US/CA?, 4,816 followers, 40.2 avg viewers, 0.83% engagement - runs giveaways
-- **[nanaparvana](https://twitch.tv/nanaparvana)** - 55/100, UK?, 182 followers, 18.8 avg viewers, 10.33% engagement
+- **[hghskyy](https://twitch.tv/hghskyy)** - 70/100, US/CA?, 690 followers, 70 avg viewers, 10.14% engagement - code IS
+- **[anthro42](https://twitch.tv/anthro42)** - 63/100, US/CA?, 254 followers, 20.2 avg viewers, 7.95% engagement
+- **[Plomblee](https://twitch.tv/plomblee)** - 60/100, UK?, 254 followers, 25.8 avg viewers, 10.16% engagement
+- **[sergiobruins](https://twitch.tv/sergiobruins)** - 59/100, US, 103 followers, 11 avg viewers, 10.68% engagement
+- **[JayRandom](https://twitch.tv/jayrandom)** - 55/100, US/CA?, 189 followers, 46.5 avg viewers, 24.6% engagement
 
 Full notes in `data/LATEST.md`; full data in the Excel pack and the board.
