@@ -1,11 +1,11 @@
-Shortlist is now 12921 streamers: 399 new since the last scan, 0 showing new giveaway or sponsor activity.
+Shortlist is now 11062 streamers: 2348 new since the last scan, 32 showing new giveaway or sponsor activity.
 
 **Worth a look:**
 
-- **[hghskyy](https://twitch.tv/hghskyy)** - 70/100, US/CA?, 690 followers, 70 avg viewers, 10.14% engagement - code IS
-- **[anthro42](https://twitch.tv/anthro42)** - 63/100, US/CA?, 254 followers, 20.2 avg viewers, 7.95% engagement
-- **[Plomblee](https://twitch.tv/plomblee)** - 60/100, UK?, 254 followers, 25.8 avg viewers, 10.16% engagement
-- **[sergiobruins](https://twitch.tv/sergiobruins)** - 59/100, US, 103 followers, 11 avg viewers, 10.68% engagement
-- **[JayRandom](https://twitch.tv/jayrandom)** - 55/100, US/CA?, 189 followers, 46.5 avg viewers, 24.6% engagement
+- **[32bitless](https://twitch.tv/32bitless)** - 71/100, US/CA?, 106 followers, 11.2 avg viewers, 10.57% engagement - runs giveaways
+- **[etrain163](https://twitch.tv/etrain163)** - 65/100, US, 206 followers, 30 avg viewers, 14.56% engagement
+- **[UnbeatableMusic](https://twitch.tv/unbeatablemusic)** - 64/100, UK, 296 followers, 28.5 avg viewers, 9.63% engagement
+- **[NaldaXx](https://twitch.tv/naldaxx)** - 64/100, US/CA?, 1,037 followers, 78.5 avg viewers, 7.57% engagement - runs giveaways
+- **[Lazesk](https://twitch.tv/lazesk)** - 61/100, US, 800 followers, 69.5 avg viewers, 8.69% engagement
 
 Full notes in `data/LATEST.md`; full data in the Excel pack and the board.
