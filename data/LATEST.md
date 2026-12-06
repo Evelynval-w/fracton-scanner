@@ -1,87 +1,70 @@
-# Scan 05 Dec 2026 02:49 UTC
+# Scan 06 Dec 2026 01:23 UTC
 
-**11062 on the shortlist** out of 46225 channels tracked, over 8 day(s) of scanning. 1850 with confirmed location, 401 running giveaways, 202417 combined live viewers.
+**10802 on the shortlist** out of 46418 channels tracked, over 8 day(s) of scanning. 1804 with confirmed location, 413 running giveaways, 200434 combined live viewers.
 
-## New on the shortlist (2348)
+## New on the shortlist (2115)
 
 | Score | Streamer | Where | Followers | Avg viewers | Engagement | Signals |
 |---|---|---|---|---|---|---|
-| 71 | [32bitless](https://twitch.tv/32bitless) | US/CA? | 106 | 11.2 | 10.57% | giveaways |
-| 65 | [etrain163](https://twitch.tv/etrain163) | US | 206 | 30 | 14.56% | - |
-| 64 | [UnbeatableMusic](https://twitch.tv/unbeatablemusic) | UK | 296 | 28.5 | 9.63% | - |
-| 64 | [NaldaXx](https://twitch.tv/naldaxx) | US/CA? | 1,037 | 78.5 | 7.57% | giveaways |
-| 61 | [Lazesk](https://twitch.tv/lazesk) | US | 800 | 69.5 | 8.69% | - |
-| 61 | [ClutchPV](https://twitch.tv/clutchpv) | UK? | 130 | 24 | 18.46% | - |
-| 61 | [WorldConspiracyEvents](https://twitch.tv/worldconspiracyevents) | US | 160 | 39.5 | 24.69% | - |
-| 61 | [hiatusesports](https://twitch.tv/hiatusesports) | US | 169 | 21 | 12.43% | - |
-| 61 | [ItsBuddyLove](https://twitch.tv/itsbuddylove) | US | 370 | 31.5 | 8.51% | - |
-| 60 | [lunaofthesea](https://twitch.tv/lunaofthesea) | CA | 100 | 8.2 | 8.2% | - |
-| 60 | [TheSteeJans](https://twitch.tv/thesteejans) | UK | 101 | 9.3 | 9.21% | - |
-| 60 | [MindfulJellyfish](https://twitch.tv/mindfuljellyfish) | US/CA? | 1,262 | 80 | 6.34% | giveaways |
-| 60 | [kirstay](https://twitch.tv/kirstay) | UK | 4,572 | 68.5 | 1.5% | giveaways, code KIRSTAY |
-| 59 | [Plucky](https://twitch.tv/plucky) | US | 5,462 | 58.4 | 1.07% | giveaways |
-| 59 | [BigKettleBoy](https://twitch.tv/bigkettleboy) | CA | 153 | 15 | 9.8% | - |
-| 59 | [und3rling](https://twitch.tv/und3rling) | CA | 540 | 25.5 | 4.72% | - |
-| 59 | [EkynoxV](https://twitch.tv/ekynoxv) | CA | 102 | 10 | 9.8% | - |
-| 58 | [GameFoolJay](https://twitch.tv/gamefooljay) | US/CA? | 927 | 52 | 5.61% | - |
-| 58 | [curlssss_](https://twitch.tv/curlssss_) | US/CA? | 1,410 | 105.5 | 7.48% | giveaways |
-| 58 | [ZeyrinX](https://twitch.tv/zeyrinx) | UK? | 461 | 41.8 | 9.07% | - |
-| 58 | [Reyvolution](https://twitch.tv/reyvolution) | CA | 317 | 24.5 | 7.73% | - |
-| 57 | [PokeRicer](https://twitch.tv/pokericer) | UK? | 1,858 | 39.8 | 2.14% | giveaways |
-| 56 | [Itz_Kratz](https://twitch.tv/itz_kratz) | UK? | 314 | 84.5 | 26.91% | - |
-| 56 | [RoxieRae](https://twitch.tv/roxierae) | UK? | 2,683 | 87.2 | 3.25% | giveaways |
-| 56 | [CaptainBartholomew1720](https://twitch.tv/captainbartholomew1720) | US/CA? | 356 | 48 | 13.48% | - |
+| 80 | [bussdownjc](https://twitch.tv/bussdownjc) | US | 369 | 37 | 10.03% | - |
+| 79 | [Soviliss](https://twitch.tv/soviliss) | CA | 499 | 48 | 9.62% | giveaways |
+| 69 | [aeromeridiantv](https://twitch.tv/aeromeridiantv) | US | 123 | 10 | 8.13% | giveaways |
+| 69 | [Nawqd](https://twitch.tv/nawqd) | US/CA? | 254 | 23.5 | 9.25% | giveaways |
+| 68 | [apollofvbr](https://twitch.tv/apollofvbr) | US/CA? | 857 | 76.4 | 8.91% | - |
+| 66 | [LonelyOnTop98](https://twitch.tv/lonelyontop98) | US/CA? | 106 | 11.5 | 10.85% | giveaways |
+| 63 | [ieatbedrockk](https://twitch.tv/ieatbedrockk) | UK? | 360 | 20.2 | 5.61% | giveaways |
+| 60 | [Kendashe](https://twitch.tv/kendashe) | UK | 106 | 15.5 | 14.62% | - |
+| 60 | [SophisticatedToddler](https://twitch.tv/sophisticatedtoddler) | CA | 3,148 | 55.5 | 1.76% | giveaways, code MIDGE15 |
+| 60 | [AkiDahlia](https://twitch.tv/akidahlia) | US/CA? | 1,064 | 85 | 7.99% | giveaways |
+| 57 | [Catsomnia_](https://twitch.tv/catsomnia_) | UK? | 317 | 27.5 | 8.68% | - |
+| 56 | [hello_confusion](https://twitch.tv/hello_confusion) | UK? | 139 | 28.5 | 20.5% | - |
+| 56 | [iTantrums](https://twitch.tv/itantrums) | UK? | 836 | 83.8 | 10.02% | - |
+| 56 | [Arrehh_](https://twitch.tv/arrehh_) | UK | 193 | 10.5 | 5.44% | code ARREH |
+| 56 | [TheRealSkillerzZ_](https://twitch.tv/therealskillerzz_) | UK? | 264 | 34.5 | 13.07% | - |
+| 56 | [CandyWhite08](https://twitch.tv/candywhite08) | US/CA? | 504 | 53.5 | 10.62% | - |
+| 56 | [ProPuffin13](https://twitch.tv/propuffin13) | UK? | 173 | 19 | 10.98% | - |
+| 56 | [kadylourp](https://twitch.tv/kadylourp) | UK? | 449 | 62 | 13.81% | - |
+| 56 | [p1ayer624](https://twitch.tv/p1ayer624) | US/CA? | 136 | 23.5 | 17.28% | - |
+| 56 | [mesyeflaco](https://twitch.tv/mesyeflaco) | US/CA? | 166 | 39 | 23.49% | - |
+| 56 | [ASMarvellous](https://twitch.tv/asmarvellous) | UK? | 310 | 31 | 10.0% | - |
+| 56 | [cpa____](https://twitch.tv/cpa____) | US/CA? | 111 | 21.5 | 19.37% | - |
+| 56 | [ItsEndora](https://twitch.tv/itsendora) | US | 434 | 81.5 | 18.78% | - |
+| 56 | [6isher](https://twitch.tv/6isher) | US/CA? | 501 | 50 | 9.98% | - |
+| 56 | [arkkady1504](https://twitch.tv/arkkady1504) | UK? | 112 | 66 | 58.93% | - |
 
-## Newly spotted giveaway or sponsor activity (32)
-- **IEpic2** started advertising a giveaway - DROPS ON Bellaphone PARAGON RIGHT MEOW YIPEE !discord !giveaway
-- **FaeyaKim** started advertising a giveaway - Day 4: POLAR CAPS | Giveaways!! | FUNCOM CREATOR | @Thorenoak Birthday Stream! | Chill Stream | Cetus+Scorpius | 🇨🇦 🏳️‍🌈
-- **xsawsy** started advertising a giveaway - 🔴 THE AL'MUT RACES! | CETUS | Chill Community Vibes | SawSquad HQ | !coins !discord !giveaway
-- **stitchberryg** started advertising a giveaway - Crochet Potion Bottle...Peen...? (giveaway prep) I 18+
-- **YamaJuugo** started advertising a giveaway - INDIE HORROR - END OF ABYSS // !goal !giveaway !treegoal
-- **Dereketti** started advertising a giveaway - ⚽ getting coached by THE Yoichi Isagi @gradealosersisagiyoichi ⚽ SCREW IT ALL ⚽ bundle giveaway is LIVE ⚽ --> !discord
-- **Botanicole** started advertising a giveaway - [DROPS] Forever & ever + Partner Party @ 7PM ♾️| Giveaways Later!!!! | !lurk !qotd !drops
-- **HopeGGXO** started advertising a giveaway and is carrying code HOPEGGXO - fortnite surprise power hours! ⋆ EPIC CODE HOPEGGXO ⋆ !clip !links !lurk
-- **macmealstrom** started advertising a giveaway and is carrying code 879580235 - world of warcraft come say hello
-- **letiredd** started advertising a giveaway - {18+} EN/FR - Its Friyay - !giveaway
-- **XHawkeyeTV** started advertising a giveaway - 🎯GRINDING CS!!!! | ROAD TO 500 FOLLOWERS!!!! | KNIFE GIVEAWAY AND 12 HR STREAM THIS SUNDAY!!!!!
-- **JadeSeiren** started advertising a giveaway - (18+)[DROPS]🎁 Just a Tank Asking for a Christmas Miracle 🎄|💎Diamond Lobbies💎|🎁 Giveaways & Goals 🎯| Road to 700!🦝
-- **KC_Snipess** started advertising a giveaway - |🍒DAY 4 OF 25 DAYS OF SNIPEMAS🍒  | !GIVEAWAY??
-- **subparsorcery** is carrying code SUBPARSORCERY - The One Piece Is The Friends We Made Along The Way | Use Code SUBPARSORCERY In The Item Shop!
-- **Zecelery** started advertising a giveaway - GIVEAWAY! Also we're going back to Freak-Zee Fridays! | !discord !clip
-- **Saint_Sunlight** started advertising a giveaway - Day 282 | [GIVEAWAY] Golden miku will come home ☀️
-- **HAIRDIAPER** started advertising a giveaway - It's time for our first ever BIRTHDAY SUBATHON! Come celebrate! || COMMUNITY DAY || Wheel Spins, BeanBoozled, JOLOCHIPS 
-- **Leil13** started advertising a giveaway - (Giveaway Ongoing) From chill games to thrill games with @techdruidsinn !!! | !charity !givedeets
-- **Queenie** is carrying code ENGLISH - [18+][Vtuber][DROPS] Official CC | Come get your creator code <3 | Uncapped Subathon Day 22 | !code
-- **DiscipleDakota** started advertising a giveaway - TGIF! Fri-YAY! Gaming, Goofing around & Giveaways! Join in :) 2 Kings 15 Reading & Prayers
-- **jennychosen** started advertising a giveaway - [PARTNER PUSH] 🥺 1st BLIND Play Through 🧸 New Bandai Namco Creator 🧸 Giveaways Dec 9th ☕ ♡ !nexus !discord !yt ♡
-- **JrdnnOfficial** started advertising a giveaway - ✅🍻 F'D UP FRIDAY! 🍻✅ EVERY 10 SUBS = WHEEL SPIN! 😮✅ BEER TASTE TESTING! 😮✅ !discord !socials
-- **inno30mg** started advertising a giveaway - HAJIN JANITOR /  COULD WIN A CONTROLLER HERE (KINDA) !sens !controller !fart2 !giveaway
-- **itsbald_** started advertising a giveaway - COMMUNITY GAMES/ BATTLEPASS GIVEAWAYS | !ORG  |TABS/LURKS ARE APPRECIATED  | !SENS !SPECS !EPIC
-- **D3V_streams** started advertising a giveaway - DAY 3 OF 25 DAYS OF STREAMMAS - GIFTCARD GIVEAWAY END OF MONTH - GTA 6 STORY CONTINUED - BEST MONTH OF THE YEAR!
-- **princess_buttercup** started advertising a giveaway - Hela Giveaway Day with @ryronadreki  !bourbon, !yay, !hug, !smack, !clip, !steam
-- **MagicallyMiaaa** is carrying code MAGICALLYMIAAA - ✨☠️One Last Treasure Hunt! 🗺️✨ Community Treasure Hunting Shenanigans!| CODE: MAGICALLYMIAAA ☠️✨!discord !socials !cc
-- **Daddy_Vittorio** started advertising a giveaway - [18+] [Open Lobbies!] Daddy's waiting for you! | !Giveaway: Content Warning
-- **aNerdKnight** started advertising a giveaway - {18+} Shirt raffle and art requests from the community !discord
-- **CarbsCode** is carrying code CHALLENGES - [Godot] More Advent Of Code Challenges In Godot! But Also Fixing The Rotation On Room Maker Real Quick Too XD
-- **MorganaMoonveil** is carrying code MORGANAMOONVEIL - 💜DROPS💜 Nikki's Bday is Sunday🎂???💜Lurkers welcome 💜 !cawcaw !couch !kofi !morganamerch get 10% off with subs
-- **RoyalQueenAnndy** is carrying code ROYALQUEENANNDY - New player 👀Aim,shoot🤨 Fortnite token hunt 👑 💕+18👑COME TO SAY Hello, need backup💥
+## Newly spotted giveaway or sponsor activity (15)
+- **DatsSpicy** started advertising a giveaway and is carrying code DATSSPICY - 2K Subathon ✨ | Final Partner Push 12/12 ✅ | Community Games > New Map | !giveaway 👀
+- **LordOfLemonade** started advertising a giveaway - Accepting Donations for Guild + Next Event Giveaway! Just chilling on Maple Game meeting the Lemons today!
+- **greyrainyday** started advertising a giveaway - Fashion Show 4,150PLAT PRIZE POOL!!! ANYONE MAY JOIN IN! TYPE "!join" TO GET IN!!!!!
+- **dassin__** started advertising a giveaway - GIVEAWAY: Guilded Phoenix Ship Crest // Unrelated: 9,805 hrs until Shrouded Ghost | !socials !throne !discord
+- **RabiTheWise** started advertising a giveaway - Fallout 3: Polly Pocket & Her Pocket Rocket! She's Got A Surprize For You, Just Check Your Pocket & Find The Rocket!
+- **FerraTheBat** started advertising a giveaway - ADHD Final Boss | !tree !giveaway
+- **SnickerD0odle** is carrying code DOOD - ☀️ALL DROPS☀️ MOZZY - NA Server !refer !discord Use code DOOD @ checkout!
+- **bandicootplaya** started advertising a giveaway - GIVEAWAY DATE CONFIRMED!!!1
+- **jsaka0** started advertising a giveaway - CLUBS WHEEL SPINS!
+- **x7scoop** started advertising a giveaway - ♾️ Chapter 8 Infinite Fortnite ♾️ | Battlepass Giveaway | !discord !lurk
+- **Novattm** started advertising a giveaway - !!!!RATING BASES 100M PER + ELY GIVEAWAY !!!! I DONT GAMBLE !!!! MINIGAMES !!!! !!!!
+- **aukai89** started advertising a giveaway - Pyramid head engaged!! But my friend is high. Oh boy!  !saei !howl !giveaway
+- **Hextir** started advertising a giveaway - Packing giveaways! Giveaway at the end of the stream today. Subathon Day 61
+- **alluring_destiny** started advertising a giveaway - 🌸DESTINYTHON DAY 61: premier and more tourneyyyy🌸!giveaway🌸!pet🌸!discord🌸!list🌸
+- **LocalBandSmokeout** started advertising a giveaway - 🔥 SEND ME YOUR FAVORITE SONG! | LIVE Music Reactions | ANY Genre, ANY Country 🌎| Subs = 2 Songs
 
 ## Score moves
-- IEpic2: 32 -> 65 (up), 44 avg viewers, 2 days live
-- xsawsy: 42 -> 61 (up), 54.7 avg viewers, 3 days live
-- stitchberryg: 39 -> 58 (up), 15 avg viewers, 2 days live
-- JadeSeiren: 28 -> 47 (up), 8.2 avg viewers, 5 days live
-- thenomnomer: 33 -> 51 (up), 21.3 avg viewers, 3 days live
-- Saint_Sunlight: 27 -> 45 (up), 5.7 avg viewers, 3 days live
-- FaeyaKim: 47 -> 64 (up), 40.7 avg viewers, 3 days live
-- Dereketti: 39 -> 56 (up), 74 avg viewers, 4 days live
-- Jigenn0: 52 -> 68 (up), 24.7 avg viewers, 3 days live
-- letiredd: 34 -> 50 (up), 9 avg viewers, 3 days live
-- XHawkeyeTV: 31 -> 47 (up), 8 avg viewers, 2 days live
-- KC_Snipess: 31 -> 47 (up), 8.2 avg viewers, 4 days live
-- HAIRDIAPER: 29 -> 45 (up), 7.5 avg viewers, 2 days live
-- DiscipleDakota: 28 -> 44 (up), 9 avg viewers, 2 days live
-- NiskaVT: 27 -> 43 (up), 22.3 avg viewers, 3 days live
+- jsaka0: 24 -> 47 (up), 20.7 avg viewers, 3 days live
+- greyrainyday: 41 -> 59 (up), 12.2 avg viewers, 3 days live
+- FerraTheBat: 36 -> 54 (up), 9.4 avg viewers, 5 days live
+- m4ttkay: 34 -> 51 (up), 26.3 avg viewers, 3 days live
+- x7scoop: 30 -> 47 (up), 9.3 avg viewers, 3 days live
+- Hextir: 27 -> 44 (up), 88.2 avg viewers, 4 days live
+- alluring_destiny: 24 -> 41 (up), 15.3 avg viewers, 3 days live
+- LocalBandSmokeout: 22 -> 39 (up), 13.7 avg viewers, 3 days live
+- dassin__: 40 -> 56 (up), 37 avg viewers, 3 days live
+- NyxaraCasting: 39 -> 55 (up), 65.5 avg viewers, 2 days live
+- RabiTheWise: 38 -> 54 (up), 12.5 avg viewers, 4 days live
+- bandicootplaya: 33 -> 49 (up), 6.5 avg viewers, 2 days live
+- Novattm: 30 -> 46 (up), 43.3 avg viewers, 3 days live
+- eva_pallass: 30 -> 46 (up), 27.2 avg viewers, 4 days live
+- LordOfLemonade: 44 -> 59 (up), 29.3 avg viewers, 3 days live
 
-## Dropped off (4207)
-00_bailey, 00JerkFaceJewel00, 0il420710killerganjaman, 0ne_autumn, 13Ruzi, 1amwhy, 1FeDxWiLsOn, 1girlstop, 1karl1, 23sunflowers, 240Nick, 2Alol, 2BitGalaxy, 2crypticTV, 2dShane, 2HG909, 2tonelyrick, 30tv_, 3CGC, 3DPOLY, 3DriveMC, 3xbrayy, 40tucc, 420Spartacus, 4emili4, 5olid5nake, 666_Heretic, 66GrimDemise66, 69狼_, 6Abyss, 6AXIS, 6xChaz, 7Aatreyu7, 7xzayskii, 7zeek_, 868_GARIB, 8bitJimmy, 8BitNuggetz, 8BitTigger, 91NEM
+## Dropped off (2375)
+0_oBounty, 0hSnapItsBritt, 0rgnn, 10iSeeNicki, 126jay, 1beffy, 1kuraudo, 32bitless, 346abz, 34filmz, 3Shai, 40GForever, 4everKaleb, 4lettaz, 631vintage, 6Makkashi6, 720zone, 8vaLuigi, 988884212, 997WTN, 9akif, 9Milesy, 9RJP6, A2P1NK, A7XSYNNER36, Aaigami, aarmani, AaronScotz, aashwarr, AbbyyyJo, abielle, aboveaveragecody, AC130M102420, AC3GOD_, Acedialyte, acerbase12, acexprince, AdiPhase, adobo_big_mac, adudenamedtracy
