@@ -1,65 +1,65 @@
-# Weekly scan summary - week to 30 Nov 2026
+# Weekly scan summary - week to 07 Dec 2026
 
-- **15463 streamers on the shortlist** right now
-- **2561 new** this week
-- **689** currently showing giveaway or sponsor activity
-- 2 scans completed over the week
-- 282585 combined live viewers across the shortlist
+- **8792 streamers on the shortlist** right now
+- **3782 new** this week
+- **445** currently showing giveaway or sponsor activity
+- 5 scans completed over the week
+- 165406 combined live viewers across the shortlist
 
-**Where they are:** UK? 8689, US/CA? 3543, US 1479, CA 897, UK 855
+**Where they are:** US/CA? 3996, UK? 2989, US 932, CA 580, UK 295
 
 ## Best new finds this week
 
 | Score | Streamer | Where | Followers | Avg viewers | Engagement |
 |---|---|---|---|---|---|
-| 77 | [Soviliss](https://twitch.tv/soviliss) | CA | 461 | 42.5 | 9.22% |
-| 71 | [TheCrustyAlmond](https://twitch.tv/thecrustyalmond) | UK? | 137 | 13.2 | 9.64% |
-| 70 | [Toutuntotem](https://twitch.tv/toutuntotem) | CA | 146 | 9.2 | 6.3% |
-| 67 | [BOOkcpu](https://twitch.tv/bookcpu) | UK? | 122 | 21.6 | 17.7% |
-| 67 | [gunzablazin80](https://twitch.tv/gunzablazin80) | CA | 158 | 21.0 | 13.29% |
-| 65 | [TommyyGunns](https://twitch.tv/tommyygunns) | US/CA? | 121 | 15.5 | 12.81% |
-| 64 | [ItsStradsOrBrad](https://twitch.tv/itsstradsorbrad) | UK | 104 | 26.0 | 25.0% |
-| 64 | [WhoopieGhoulberg](https://twitch.tv/whoopieghoulberg) | UK | 116 | 16.0 | 13.79% |
-| 62 | [CoznicTV](https://twitch.tv/coznictv) | US/CA? | 645 | 36.0 | 5.58% |
-| 62 | [midnightrose17_](https://twitch.tv/midnightrose17_) | CA | 117 | 12.0 | 10.26% |
-| 61 | [guckylive](https://twitch.tv/guckylive) | US/CA? | 480 | 22.3 | 4.65% |
-| 61 | [RivtalDM](https://twitch.tv/rivtaldm) | US | 363 | 32.0 | 8.82% |
-| 60 | [Aiden_mooo](https://twitch.tv/aiden_mooo) | UK? | 128 | 9.7 | 7.58% |
-| 60 | [eric14_emp](https://twitch.tv/eric14_emp) | UK? | 156 | 33.2 | 21.28% |
-| 60 | [Ladz11](https://twitch.tv/ladz11) | UK? | 112 | 34.2 | 30.54% |
+| 71 | [32bitless](https://twitch.tv/32bitless) | US/CA? | 106 | 11.2 | 10.57% |
+| 71 | [VeraTruth1](https://twitch.tv/veratruth1) | US/CA? | 122 | 34.0 | 27.87% |
+| 70 | [hghskyy](https://twitch.tv/hghskyy) | US/CA? | 690 | 70.0 | 10.14% |
+| 69 | [aeromeridiantv](https://twitch.tv/aeromeridiantv) | US | 123 | 10.0 | 8.13% |
+| 66 | [LonelyOnTop98](https://twitch.tv/lonelyontop98) | US/CA? | 106 | 11.5 | 10.85% |
+| 65 | [miichiverse](https://twitch.tv/miichiverse) | CA | 128 | 39.0 | 30.47% |
+| 64 | [NaldaXx](https://twitch.tv/naldaxx) | US/CA? | 1,037 | 78.5 | 7.57% |
+| 64 | [ItsEndora](https://twitch.tv/itsendora) | US | 434 | 79.3 | 18.27% |
+| 63 | [ieatbedrockk](https://twitch.tv/ieatbedrockk) | UK? | 360 | 20.2 | 5.61% |
+| 63 | [OutCastClubHouse](https://twitch.tv/outcastclubhouse) | US | 170 | 13.0 | 7.65% |
+| 62 | [tys0n_mk](https://twitch.tv/tys0n_mk) | CA | 164 | 16.0 | 9.76% |
+| 61 | [hiatusesports](https://twitch.tv/hiatusesports) | US | 169 | 21.0 | 12.43% |
+| 61 | [WorldConspiracyEvents](https://twitch.tv/worldconspiracyevents) | US | 160 | 39.5 | 24.69% |
+| 61 | [MevansGo](https://twitch.tv/mevansgo) | US | 158 | 27.0 | 17.09% |
+| 60 | [sergiobruins](https://twitch.tv/sergiobruins) | US | 103 | 11.0 | 10.68% |
 
 ## Giveaway and sponsor activity
-- **0000rico** (CA, 852 followers) - runs giveaways
-- **31_Ash** (UK, 1,275 followers) - code 31ASH
-- **5ithzOg** (UK?, 138 followers) - runs giveaways
-- **619Len** (US, 1,537 followers) - code 619LEN
-- **7Aatreyu7** (US/CA?, 432 followers) - runs giveaways
-- **80HDSubstance** (UK?, 3,935 followers) - code NINJABERRY
-- **99PCTGOD** (UK?, 3,728 followers) - runs giveaways
-- **Abstics** (UK?, 3,231 followers) - code ABSTICS
-- **AbyssalBearVT** (UK?, 531 followers) - runs giveaways
-- **ActualEducation** (US/CA?, 2,672 followers) - runs giveaways
-- **Aether_Kitty** (UK?, 2,305 followers) - runs giveaways
-- **aethybryr** (US, 970 followers) - runs giveaways
-- **AgentJokerVT** (UK?, 554 followers) - runs giveaways
-- **agentsadboi** (US/CA?, 1,594 followers) - code AGENTSADBOI
-- **Ai_Andrew_** (UK?, 1,329 followers) - code WERDNA
-- **AikoWraith** (UK?, 632 followers) - runs giveaways, code AIKOWRAITH
-- **Aileeniebeans** (UK?, 362 followers) - runs giveaways
-- **Airhead022** (US/CA?, 3,416 followers) - code AIRHEAD022, ENGLISH
-- **ajshowem** (UK, 5,431 followers) - code AJSHOWEM
-- **AlienZ_Z** (UK?, 1,591 followers) - runs giveaways
+- **0000rico** (CA, 861 followers) - runs giveaways
+- **100MOVESDJ** (US/CA?, 3,273 followers) - runs giveaways, code 100MOVESDJ
+- **619Len** (US, 1,553 followers) - code 619LEN
+- **80HDSubstance** (UK?, 3,934 followers) - code NINJABERRY
+- **AcceptedTV** (US/CA?, 4,103 followers) - runs giveaways
+- **Acrturus** (UK?, 427 followers) - runs giveaways
+- **Aether_Kitty** (UK?, 2,312 followers) - runs giveaways
+- **aethybryr** (US, 998 followers) - runs giveaways
+- **AFlyGuy_** (US/CA?, 362 followers) - code FLYGUY10
+- **AgentJokerVT** (UK?, 567 followers) - runs giveaways
+- **agentsadboi** (US/CA?, 1,605 followers) - code AGENTSADBOI
+- **Ai_Andrew_** (UK?, 1,330 followers) - code WERDNA
+- **AikoWraith** (UK?, 632 followers) - code AIKOWRAITH
+- **ajshowem** (UK, 5,651 followers) - code AJSHOWEM
+- **AkiDahlia** (US/CA?, 1,064 followers) - runs giveaways
+- **AlleahTV** (US/CA?, 3,550 followers) - runs giveaways
+- **AllieRainbowTV** (US/CA?, 1,736 followers) - runs giveaways
+- **alluring_destiny** (US/CA?, 1,652 followers) - runs giveaways
+- **alwaysshmile** (UK?, 3,353 followers) - code SHMILE
+- **AmkZul** (US, 3,565 followers) - runs giveaways
 
 ## Climbing the list
-- HaasChaos: 22 -> 41
-- praisewz_: 21 -> 40
-- BrainiacVP: 26 -> 44
-- karqueuetie: 24 -> 42
-- StompsBurr: 37 -> 55
-- Eotidiss: 34 -> 51
-- moorebidTV: 41 -> 58
-- Alyciiea: 22 -> 38
-- giraffey_: 43 -> 59
-- lilly_gothic: 37 -> 53
+- IEpic2: 32 -> 69
+- Solelock_: 23 -> 49
+- Euphony: 27 -> 51
+- jsaka0: 24 -> 47
+- alluring_destiny: 24 -> 44
+- greyrainyday: 39 -> 59
+- m4ttkay: 34 -> 54
+- MadHaus3: 27 -> 47
+- MaMsies: 33 -> 53
+- sicx777: 32 -> 52
 
 Full detail in `data/fracton_streamers.xlsx` and `data/fracton_board.html`.
