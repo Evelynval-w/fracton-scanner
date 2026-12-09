@@ -1,57 +1,60 @@
-# Scan 08 Dec 2026 06:56 UTC
+# Scan 09 Dec 2026 04:28 UTC
 
-**8929 on the shortlist** out of 38436 channels tracked, over 8 day(s) of scanning. 1279 with confirmed location, 315 running giveaways, 169816 combined live viewers.
+**11045 on the shortlist** out of 41897 channels tracked, over 9 day(s) of scanning. 1492 with confirmed location, 378 running giveaways, 207891 combined live viewers.
 
-## New on the shortlist (1514)
+## New on the shortlist (2298)
 
 | Score | Streamer | Where | Followers | Avg viewers | Engagement | Signals |
 |---|---|---|---|---|---|---|
-| 68 | [apollofvbr](https://twitch.tv/apollofvbr) | US/CA? | 852 | 77.8 | 9.13% | - |
-| 66 | [lootenant__](https://twitch.tv/lootenant__) | US/CA? | 409 | 121.5 | 29.71% | giveaways |
-| 66 | [Zackkickit](https://twitch.tv/zackkickit) | US/CA? | 138 | 15.5 | 11.23% | giveaways |
-| 64 | [mangledcroww](https://twitch.tv/mangledcroww) | US/CA? | 186 | 61.4 | 33.01% | - |
-| 60 | [Melisa_79](https://twitch.tv/melisa_79) | CA | 397 | 121.5 | 30.6% | - |
-| 59 | [CountStonkula64](https://twitch.tv/countstonkula64) | US | 129 | 12.5 | 9.69% | - |
-| 59 | [akaKERB](https://twitch.tv/akakerb) | US/CA? | 300 | 28.2 | 9.4% | - |
-| 58 | [mbeheadshot_103](https://twitch.tv/mbeheadshot_103) | US/CA? | 378 | 65 | 17.2% | - |
-| 58 | [klavintv](https://twitch.tv/klavintv) | US/CA? | 899 | 81 | 9.01% | - |
-| 57 | [jesuzdiazz](https://twitch.tv/jesuzdiazz) | US/CA? | 111 | 9.5 | 8.56% | Streamlabs |
-| 57 | [IamDrJekyl](https://twitch.tv/iamdrjekyl) | CA | 198 | 18 | 9.09% | - |
-| 57 | [Arianna27x](https://twitch.tv/arianna27x) | CA | 163 | 14.5 | 8.9% | - |
-| 56 | [IronPibble](https://twitch.tv/ironpibble) | US/CA? | 395 | 40 | 10.13% | - |
-| 56 | [anthro42](https://twitch.tv/anthro42) | US/CA? | 265 | 21.8 | 8.23% | - |
-| 56 | [TeCkNoHoW](https://twitch.tv/tecknohow) | US/CA? | 113 | 11.2 | 9.91% | - |
-| 56 | [KatrellTV](https://twitch.tv/katrelltv) | US/CA? | 430 | 47.5 | 11.05% | - |
-| 56 | [iamjoettv](https://twitch.tv/iamjoettv) | US/CA? | 223 | 23 | 10.31% | - |
-| 56 | [Jeffe_Cutestory](https://twitch.tv/jeffe_cutestory) | UK? | 103 | 10.8 | 10.49% | - |
-| 56 | [busspatoon](https://twitch.tv/busspatoon) | US/CA? | 295 | 42.5 | 14.41% | - |
-| 56 | [Viperizanami](https://twitch.tv/viperizanami) | US/CA? | 440 | 49 | 11.14% | - |
-| 56 | [omgSWAGEY](https://twitch.tv/omgswagey) | US/CA? | 198 | 35.5 | 17.93% | - |
-| 56 | [rosaacs](https://twitch.tv/rosaacs) | US/CA? | 246 | 34.5 | 14.02% | - |
-| 56 | [JiguTTV](https://twitch.tv/jiguttv) | US | 159 | 17 | 10.69% | - |
-| 56 | [TheFinisher__](https://twitch.tv/thefinisher__) | US/CA? | 345 | 54 | 15.65% | - |
-| 56 | [klbys](https://twitch.tv/klbys) | US/CA? | 207 | 43.5 | 21.01% | - |
+| 72 | [DFUCloud](https://twitch.tv/dfucloud) | US/CA? | 253 | 22 | 8.7% | giveaways, StreamElements |
+| 65 | [vietmenese](https://twitch.tv/vietmenese) | US/CA? | 262 | 21.5 | 8.21% | giveaways |
+| 64 | [scullspy](https://twitch.tv/scullspy) | US | 258 | 51 | 19.77% | - |
+| 62 | [RyRunThaMan](https://twitch.tv/ryrunthaman) | US/CA? | 317 | 20 | 6.31% | giveaways |
+| 62 | [5ve5](https://twitch.tv/5ve5) | US/CA? | 357 | 36.6 | 10.25% | - |
+| 58 | [Red5ve](https://twitch.tv/red5ve) | US | 2,914 | 72 | 2.47% | giveaways |
+| 58 | [spicysneezel](https://twitch.tv/spicysneezel) | CA | 2,029 | 59 | 2.91% | giveaways |
+| 58 | [qqkarleon](https://twitch.tv/qqkarleon) | UK? | 100 | 56 | 56.0% | - |
+| 58 | [iLoveAlyssaJane](https://twitch.tv/ilovealyssajane) | US | 135 | 13 | 9.63% | - |
+| 58 | [333raiderz](https://twitch.tv/333raiderz) | UK | 106 | 10 | 9.43% | - |
+| 57 | [itsruthlessss](https://twitch.tv/itsruthlessss) | US | 1,134 | 45.5 | 4.01% | giveaways |
+| 57 | [PokeRicer](https://twitch.tv/pokericer) | UK? | 1,867 | 43.2 | 2.31% | giveaways |
+| 57 | [ChiliTheBun](https://twitch.tv/chilithebun) | UK | 463 | 19.5 | 4.21% | giveaways |
+| 57 | [McF1lthy](https://twitch.tv/mcf1lthy) | US/CA? | 520 | 28.5 | 5.48% | giveaways |
+| 56 | [alyssa4869](https://twitch.tv/alyssa4869) | CA | 112 | 10 | 8.93% | - |
+| 55 | [vauyune](https://twitch.tv/vauyune) | US/CA? | 330 | 36.5 | 11.06% | - |
+| 55 | [penguiniiee](https://twitch.tv/penguiniiee) | US/CA? | 135 | 14.8 | 10.96% | - |
+| 55 | [mountaincat359](https://twitch.tv/mountaincat359) | US | 240 | 8.5 | 3.54% | giveaways |
+| 55 | [BristlePinetail](https://twitch.tv/bristlepinetail) | US/CA? | 215 | 21.5 | 10.0% | - |
+| 55 | [Fenrhiel](https://twitch.tv/fenrhiel) | US/CA? | 149 | 25 | 16.78% | - |
+| 55 | [wild_man1029](https://twitch.tv/wild_man1029) | US/CA? | 219 | 33.5 | 15.3% | - |
+| 55 | [maximarex10](https://twitch.tv/maximarex10) | US/CA? | 466 | 52.5 | 11.27% | - |
+| 55 | [zaraion](https://twitch.tv/zaraion) | US/CA? | 402 | 67 | 16.67% | - |
+| 55 | [ashk_xiv](https://twitch.tv/ashk_xiv) | US/CA? | 406 | 60.5 | 14.9% | - |
+| 55 | [salamiawwm](https://twitch.tv/salamiawwm) | US/CA? | 383 | 47 | 12.27% | - |
 
-## Newly spotted giveaway or sponsor activity (2)
-- **HeartAlicious** started advertising a giveaway - Worlds Most Based Vtuber-You Are Enough!- Charity Stream Marathon-All BITS,SUBS ECT Go To Charity -Grinch Wheel- Games- 
-- **NaelLacertus** started advertising a giveaway - [Randomizer Roulette] WHEEL SPINNING ON IT DAYO
+## Newly spotted giveaway or sponsor activity (5)
+- **HeyItsFirefly** started advertising a giveaway - ✧˖°🎉Drops + Giveaways! | Palia Update Day! | WINTER'S ECHO: BEYOND THE VEIL🎉°˖✧
+- **spookyyluna** started advertising a giveaway - [!ticket to join gold giveaway] 🖤 Community Runs 🖤 Does anyone need help?  !build !join queue
+- **LilyVelour** started advertising a giveaway - [Giveaways] New model! Hall of Monuments time! | Velourathon 2 on Saturday! | !broccoli !gfuel !beans
+- **JuiceyGMoney** started advertising a giveaway - give away date is new years !! limit 2 entry's a day. sub goal: 343/400
+- **HarlequinSoulSecretApex** started advertising a giveaway - ⛏️I WON A MINECRAFT GIVEAWAY⛏️+😂REACTS😂+🐣PALWORLD🐣
 
 ## Score moves
-- HeartAlicious: 24 -> 45 (up), 13.3 avg viewers, 3 days live
-- NaelLacertus: 28 -> 45 (up), 8.7 avg viewers, 3 days live
-- angycatchar: 43 -> 58 (up), 57.3 avg viewers, 3 days live
-- mairazhang1993: 26 -> 40 (up), 40 avg viewers, 3 days live
-- Riphulk512: 34 -> 46 (up), 12.7 avg viewers, 3 days live
-- hana_bloomfae: 37 -> 47 (up), 20.7 avg viewers, 3 days live
-- abbyredmond1961: 31 -> 41 (up), 75.3 avg viewers, 3 days live
-- Poonda_G: 23 -> 33 (up), 20.3 avg viewers, 3 days live
-- ruiuminari: 23 -> 33 (up), 14 avg viewers, 2 days live
-- chadwick_live: 22 -> 32 (up), 30 avg viewers, 3 days live
-- Sessiion: 29 -> 38 (up), 27 avg viewers, 5 days live
-- Wild_West_Waffle: 29 -> 38 (up), 6.8 avg viewers, 4 days live
-- hiiid0s3: 28 -> 37 (up), 20.7 avg viewers, 3 days live
-- CrowsterTKC: 27 -> 36 (up), 22 avg viewers, 3 days live
-- darkbr3w: 26 -> 35 (up), 9.3 avg viewers, 3 days live
+- HeyItsFirefly: 38 -> 58 (up), 52.3 avg viewers, 3 days live
+- LilyVelour: 33 -> 50 (up), 20 avg viewers, 3 days live
+- HarlequinSoulSecretApex: 23 -> 40 (up), 7.3 avg viewers, 3 days live
+- spookyyluna: 36 -> 52 (up), 125.3 avg viewers, 7 days live
+- JuiceyGMoney: 31 -> 47 (up), 7.3 avg viewers, 3 days live
+- usmediainternational02: 35 -> 50 (up), 52.3 avg viewers, 3 days live
+- Littledanski: 29 -> 44 (up), 14.3 avg viewers, 3 days live
+- coryfuVT: 33 -> 47 (up), 31.7 avg viewers, 3 days live
+- MamaPoe13: 56 -> 67 (up), 71 avg viewers, 3 days live
+- JadeSeiren: 40 -> 51 (up), 9.3 avg viewers, 3 days live
+- spyke217: 38 -> 49 (up), 12.3 avg viewers, 3 days live
+- thebajabrock: 32 -> 43 (up), 24.3 avg viewers, 3 days live
+- flak_panzer: 28 -> 39 (up), 12 avg viewers, 4 days live
+- WearATopHat: 43 -> 53 (up), 10.3 avg viewers, 3 days live
+- lassitudeszla: 34 -> 44 (up), 20.7 avg viewers, 3 days live
 
-## Dropped off (1377)
-01_Dre, 1slappyjack1, 1sufyy, 23dasilva, 23sunflowers, 2sallads, 4ForcesDigital, 52hztv, 5eil, 5olid5nake, 7r0n1c, 80hddiagnosed, abberwocky, Acegamersam, AcomaXD, AdmiralTux, adrehhh, Adtyi_, AdventurerAlm, AedwenTheCat, Aeonsgone, Aerayana, AeroRaiser, Aerynella, Aether_Kitty, AethericTV, aethybryr, AfricasWorstGamer, aGirlyB0T, AGoodPete, AGuyWithAShovel, Ahnschlott, Ai_Andrew_, AikoWraith, aimsieetheclown, AkihabaraArcade, akkichi_, Alacajam, Alfen_Wulf, alittledin0
+## Dropped off (182)
+50percentgaming, AceOfChaseLive, AceWindfallCh, Airy9213, AriaAuroraVT, arieniece, AUniverseApart, AwareWC3, azhmichel, BajaBellGrande, belleossomvt, BGearModel, Big_Kahuna0275, BigTimmuh, BooshG4TV, BowserTheHealer, brynnevida, CABGxAero, caitlinsv, CallMeVida, Canadian_RS, canadiancorgii, chanovaa, ChrisChaotix, Claude, Claytizzle, Codex_Lexicon, CoolSwift, CosmicAcidRain, cowardthekid, crazyotter14, Creationation, cuddlymuffintop, DeepFriar_, desuruchan, dj_skids24, DJKawaiiFieri, drewcifer086, Dusiica, EgoGalaxias

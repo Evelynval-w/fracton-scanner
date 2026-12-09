@@ -1,11 +1,11 @@
-Shortlist is now 8929 streamers: 1514 new since the last scan, 2 showing new giveaway or sponsor activity.
+Shortlist is now 11045 streamers: 2298 new since the last scan, 5 showing new giveaway or sponsor activity.
 
 **Worth a look:**
 
-- **[apollofvbr](https://twitch.tv/apollofvbr)** - 68/100, US/CA?, 852 followers, 77.8 avg viewers, 9.13% engagement
-- **[lootenant__](https://twitch.tv/lootenant__)** - 66/100, US/CA?, 409 followers, 121.5 avg viewers, 29.71% engagement - runs giveaways
-- **[Zackkickit](https://twitch.tv/zackkickit)** - 66/100, US/CA?, 138 followers, 15.5 avg viewers, 11.23% engagement - runs giveaways
-- **[mangledcroww](https://twitch.tv/mangledcroww)** - 64/100, US/CA?, 186 followers, 61.4 avg viewers, 33.01% engagement
-- **[Melisa_79](https://twitch.tv/melisa_79)** - 60/100, CA, 397 followers, 121.5 avg viewers, 30.6% engagement
+- **[DFUCloud](https://twitch.tv/dfucloud)** - 72/100, US/CA?, 253 followers, 22 avg viewers, 8.7% engagement - runs giveaways
+- **[vietmenese](https://twitch.tv/vietmenese)** - 65/100, US/CA?, 262 followers, 21.5 avg viewers, 8.21% engagement - runs giveaways
+- **[scullspy](https://twitch.tv/scullspy)** - 64/100, US, 258 followers, 51 avg viewers, 19.77% engagement
+- **[RyRunThaMan](https://twitch.tv/ryrunthaman)** - 62/100, US/CA?, 317 followers, 20 avg viewers, 6.31% engagement - runs giveaways
+- **[5ve5](https://twitch.tv/5ve5)** - 62/100, US/CA?, 357 followers, 36.6 avg viewers, 10.25% engagement
 
 Full notes in `data/LATEST.md`; full data in the Excel pack and the board.
